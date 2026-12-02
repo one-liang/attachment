@@ -1,0 +1,23 @@
+# attachment
+
+## Chrome 擴充功能
+
+`chrome-extensions/` 裡是從 Chrome 匯出的擴充功能，已移除 `_metadata`，解壓縮後就能直接載入。
+
+| 檔案 | 擴充功能 | 版本 |
+| --- | --- | --- |
+| `wappalyzer-6.12.9.zip` | Wappalyzer - Technology profiler | 6.12.9 |
+| `vue-devtools-8.2.1.zip` | Vue.js devtools | 8.2.1 |
+| `google-translate-2.0.18.zip` | Google Translate | 2.0.18 |
+| `detailed-seo-extension-2.2.8.zip` | Detailed SEO Extension | 2.2.8 |
+
+### 安裝方式
+
+1. 下載 zip，解壓縮到之後不會移動的位置（例如 `C:\tools\`）。
+2. 在 Chrome 打開 `chrome://extensions`，開啟右上角的「開發人員模式」。
+3. 按「載入未封裝項目」，選擇解壓縮後有 `manifest.json` 的那個資料夾。
+
+### 注意
+
+- 用這種方式載入的擴充功能不會自動更新，要換新版本得重新匯出。
+- 解壓縮後的資料夾不能移動或刪除，Chrome 每次啟動都會從那個路徑讀取。
