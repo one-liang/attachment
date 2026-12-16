@@ -13,6 +13,7 @@
 | `detailed-seo-extension-2.2.8.zip` | Detailed SEO Extension | 2.2.8 |
 | `tampermonkey-5.5.1.zip` | 篡改猴（Tampermonkey） | 5.5.1 |
 | `google-analytics-event-tracker-1.0.zip` | Google Analytics Event Tracker（測試 GA 事件） | 1.0 |
+| `omnibug-2.1.0.zip` | Omnibug（測試 GA 事件） | 2.1.0 |
 
 ### 安裝方式
 
@@ -27,3 +28,4 @@
 - Vue.js devtools 兩個版本都在 Vue 3.3.13 上測過可用，請只啟用其中一個，避免互相干擾。
 - 篡改猴的腳本沒有執行時，到 `chrome://extensions` 打開它的「詳細資料」，啟用「允許使用者腳本」（Allow User Scripts）。
 - Google Analytics Event Tracker 要先在測試的分頁點一下它的圖示，才會開始記錄；換到其他網域後要再點一次。GA4 合併送出的事件會顯示成「Unknown Event」，短時間大量送出時可能漏記。
+- Omnibug 要在 DevTools（F12）的「Omnibug」分頁查看。先打開該分頁再操作網頁，就會列出送出的 GA4 事件與參數，合併送出的事件也會列出各自的名稱。
