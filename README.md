@@ -2,12 +2,13 @@
 
 ## Chrome 擴充功能
 
-`chrome-extensions/` 裡是從 Chrome 匯出的擴充功能，已移除 `_metadata`，解壓縮後就能直接載入。
+`chrome-extensions/` 裡是從 Chrome 或 Chrome 線上應用程式商店取得的擴充功能，已移除 `_metadata`，解壓縮後就能直接載入。
 
 | 檔案 | 擴充功能 | 版本 |
 | --- | --- | --- |
 | `wappalyzer-6.12.9.zip` | Wappalyzer - Technology profiler | 6.12.9 |
-| `vue-devtools-8.2.1.zip` | Vue.js devtools | 8.2.1 |
+| `vue-devtools-8.2.1.zip` | Vue.js devtools（只支援 Vue 3） | 8.2.1 |
+| `vue-devtools-6.6.4.zip` | Vue.js devtools（支援 Vue 2 和 Vue 3） | 6.6.4 |
 | `google-translate-2.0.18.zip` | Google Translate | 2.0.18 |
 | `detailed-seo-extension-2.2.8.zip` | Detailed SEO Extension | 2.2.8 |
 
@@ -21,3 +22,4 @@
 
 - 用這種方式載入的擴充功能不會自動更新，要換新版本得重新匯出。
 - 解壓縮後的資料夾不能移動或刪除，Chrome 每次啟動都會從那個路徑讀取。
+- Vue.js devtools 兩個版本都在 Vue 3.3.13 上測過可用，請只啟用其中一個，避免互相干擾。
