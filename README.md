@@ -15,6 +15,7 @@
 | `google-analytics-event-tracker-1.0.zip` | Google Analytics Event Tracker（測試 GA 事件） | 1.0 |
 | `omnibug-2.1.0.zip` | Omnibug（測試 GA 事件） | 2.1.0 |
 | `tag-assistant-26.335.2.44.zip` | Tag Assistant（GTM 除錯，Google 官方） | 26.335.2.44 |
+| `leomeasure-datalayer-checker-7.0.0.zip` | LeoMeasure - DataLayer Checker & GTM Injector（查看 dataLayer 與代碼觸發） | 7.0.0 |
 
 ### 安裝方式
 
@@ -31,3 +32,4 @@
 - Google Analytics Event Tracker 要先在測試的分頁點一下它的圖示，才會開始記錄；換到其他網域後要再點一次。GA4 合併送出的事件會顯示成「Unknown Event」，短時間大量送出時可能漏記。
 - Omnibug 要在 DevTools（F12）的「Omnibug」分頁查看。先打開該分頁再操作網頁，就會列出送出的 GA4 事件與參數，合併送出的事件也會列出各自的名稱。
 - Tag Assistant 要搭配 GTM 後台的「預覽」或 [tagassistant.google.com](https://tagassistant.google.com/) 使用，輸入網址連線後就能查看代碼觸發狀況與 dataLayer。
+- LeoMeasure 點圖示就能在「DataLayer」分頁查看 dataLayer；「Tags Fired」分頁第一次使用要先按「Start monitoring」，頁面會重新整理並開始記錄 GA4、Google Ads、Meta 等代碼。
