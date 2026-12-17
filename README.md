@@ -7,8 +7,8 @@
 | 檔案 | 擴充功能 | 版本 |
 | --- | --- | --- |
 | `wappalyzer-6.12.9.zip` | Wappalyzer - Technology profiler | 6.12.9 |
-| `vue-devtools-8.2.1.zip` | Vue.js devtools（只支援 Vue 3） | 8.2.1 |
-| `vue-devtools-6.6.4.zip` | Vue.js devtools（支援 Vue 2 和 Vue 3） | 6.6.4 |
+| `vue-devtools-8.2.1.zip` | Vue.js devtools（只支援 Vue 3，Vue 3 專案建議用這版） | 8.2.1 |
+| `vue-devtools-6.6.4.zip` | Vue.js devtools（支援 Vue 2 和 Vue 3，備用） | 6.6.4 |
 | `google-translate-2.0.18.zip` | Google Translate | 2.0.18 |
 | `detailed-seo-extension-2.2.8.zip` | Detailed SEO Extension | 2.2.8 |
 | `tampermonkey-5.5.1.zip` | 篡改猴（Tampermonkey） | 5.5.1 |
@@ -29,7 +29,8 @@
 
 - 用這種方式載入的擴充功能不會自動更新，要換新版本得重新匯出。
 - 解壓縮後的資料夾不能移動或刪除，Chrome 每次啟動都會從那個路徑讀取。
-- Vue.js devtools 兩個版本都在 Vue 3.3.13 上測過可用，請只啟用其中一個，避免互相干擾。
+- Vue.js devtools 兩個版本都在 Vue 3.3.8（搭配 Vuex 4.1.0、Vue Router 4.2.5）和 Vue 3.3.13 上測過可用，請只啟用其中一個，避免互相干擾。Vue 3 專案優先用 8.2.1；遇到問題或要看 Vue 2 專案時再換 6.6.4。
+- Vue.js devtools 的面板預設只在開發版（例如 `npm run serve`）出現。以 `NODE_ENV=production` 打包的網站看不到，換 devtools 版本也一樣。
 - 篡改猴的腳本沒有執行時，到 `chrome://extensions` 打開它的「詳細資料」，啟用「允許使用者腳本」（Allow User Scripts）。
 - Google Analytics Event Tracker 要先在測試的分頁點一下它的圖示，才會開始記錄；換到其他網域後要再點一次。GA4 合併送出的事件會顯示成「Unknown Event」，短時間大量送出時可能漏記。
 - Omnibug 要在 DevTools（F12）的「Omnibug」分頁查看。先打開該分頁再操作網頁，就會列出送出的 GA4 事件與參數，合併送出的事件也會列出各自的名稱。
